@@ -1442,6 +1442,36 @@ CREATE TABLE IF NOT EXISTS `t_gp_conversions` (
   KEY `idx_date` (`converted_at`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+-- Table structure for `t_honour_conversions`
+CREATE TABLE IF NOT EXISTS `t_honour_conversions` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `account_name` varchar(50) NOT NULL,
+  `account_id` bigint(20) NOT NULL DEFAULT '0',
+  `ecoins_spent` int(11) NOT NULL,
+  `honour_received` int(11) NOT NULL,
+  `ratio_used` decimal(10,4) NOT NULL DEFAULT 10.0000,
+  `ip_address` varchar(64) DEFAULT NULL,
+  `converted_at` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_account_name` (`account_name`),
+  KEY `idx_converted_at` (`converted_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+-- Table structure for `t_honour_admin_logs`
+CREATE TABLE IF NOT EXISTS `t_honour_admin_logs` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `target_account` varchar(50) NOT NULL,
+  `target_account_id` bigint(20) NOT NULL DEFAULT 0,
+  `amount` int(11) NOT NULL,
+  `admin_account` varchar(50) NOT NULL,
+  `note` varchar(255) DEFAULT NULL,
+  `ip_address` varchar(64) DEFAULT NULL,
+  `created_at` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_target_account` (`target_account`),
+  KEY `idx_created_at` (`created_at`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
 -- Table structure for `t_staff_hide`
 CREATE TABLE IF NOT EXISTS `t_staff_hide` (
   `hid` smallint(6) NOT NULL AUTO_INCREMENT,
