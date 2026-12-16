@@ -1,16 +1,16 @@
 <?php
 /* PROTECTED BY TALISMAN CLOUDFLARE EDGE ENCRYPTION v3.0 */
 if(!function_exists('_talisman_runtime_key')){
-  $laba57=__DIR__;
-  while($laba57&&!file_exists($laba57.'/talisman_loader.php')){
-    $p=dirname($laba57);if($p===$laba57)break;$laba57=$p;
+  $lf4aaf=__DIR__;
+  while($lf4aaf&&!file_exists($lf4aaf.'/talisman_loader.php')){
+    $p=dirname($lf4aaf);if($p===$lf4aaf)break;$lf4aaf=$p;
   }
-  if(file_exists($laba57.'/talisman_loader.php')){require_once $laba57.'/talisman_loader.php';}
+  if(file_exists($lf4aaf.'/talisman_loader.php')){require_once $lf4aaf.'/talisman_loader.php';}
 }
-$k2232d=function_exists('_talisman_runtime_key')?_talisman_runtime_key():false;
-if($k2232d===false){header('HTTP/1.1 403 Forbidden');die('403 Security Error: Execution Locked by Cloudflare License Authority.');}
-$p161d5=base64_decode('gLB5erIItsV9Cyelu7sDSnR2KzQrQUFWaGpFWWFRTUIzWGxaZ0dwV3Y3VDdNTFBDbG53Y1RPNnNBZlltc2JpdXpicmxEYWpiMnh2TVUrMW5UbjlhRUhnWWtFaThZTDhORGFuRE9VcnkyZDRvLzVmZ21PMDlabkFCZy8yVGxGNDE5ZGtCQXpkUnFMc1NGa2NtZlF4bzA3M0paQy9YUldjMnc0eHlDa28yaWJzQzNWaENuckF5bHJiRkV1bFBnYjRNTEFNWkEvOVdUUyt4ekpzYktvd2FRcnZJUWVFUi80UStDSm5FNWh6aXdvdlhiemFFenpQc0hBb2d2RnJKY1pKVEo5L0Z6T3M1TllpdmRjOWd3dEFYMDFJVElEZlZKdDVoQm53OCtTeU9pbUxpZ2lZcFRiSWcwTE9wa2tydmxBcUptbEkwa3dMUVhkZzVkMHFpL2JtYitWc01VaDhEMjMvbHVQM0JlNWJCV0xoT3VIdWQ2NWFSRDNnMGR2cE1tVEtUZlJXaHFKYTI2Z0ttWS9GVWNUcEI5ZU9pcHlLa201Z3k0TW1Qa01hU0VXa1J4ZlBOWlA1WHNnY1JGRkJuOHlaUUkwSnNhekpuMitXOXJsMktlc04vRFhZTEpRWVA1aHpRYnRvdkl3QkUyVllhVG9KdlFZb2VoWWt3aEo2RUplTERIT2JaWlhWRzZMd3lWVW9tWVdCbm5hOTVEV3hzQ3NPVlErVThZbWdKTGxnUDdyck5TbFJrUElWd1lIbHRKNUV2aFBMck9DRVBKaFB1NEozTzlJenF6OE5FcFdvckVHMXYyaStjeFRQbWRWQUhkaTkrWWI2L1hpb1J5eFlXc0RpRHFjbDNMVDdUd3FtaHNyVXZUNXM2ZGlhNU4rWlIxWUp6aWhIMnNBPT0=');
-$if78d6=openssl_cipher_iv_length('aes-256-cbc');
-$veb20b=substr($p161d5,0,$if78d6);
-$c6861d=substr($p161d5,$if78d6);
-eval('?>'.gzinflate(openssl_decrypt($c6861d,'aes-256-cbc',$k2232d,0,$veb20b)));
+$kf1719=function_exists('_talisman_runtime_key')?_talisman_runtime_key():false;
+if($kf1719===false){header('HTTP/1.1 403 Forbidden');die('403 Security Error: Execution Locked by Cloudflare License Authority.');}
+$pbfaad=base64_decode('VA2tBgeY9iDfpI4SqoEGBnR3TXJSdmYxbnVycjdibjIzTENxcURuNzNXczNwaEIveHo3SFQxSTEyUDh5YmF6bkVtMTVBRUZ1c1dnUEFEeC9XU2R3cldhcmRKcTVmRUNGT3AzSE9NL0w4WnlCd29iZzFvS3dNR0RoVnF6UnZjZzBEWlRXazVpUlRuWWw5bFpIMGFJaDNDZ2lUOXU3OTVnbXBrSExkejVhd2EveU1haVdxYlVWTDErSjJCSUh1bGxUUWVBK1dmU0xxQ0dkWVlwOTlLL0FrNjA0c1VXczEzdWVwdjk1VGNNNFR1RlUzOGowM1BxWHBoTFBtbm0yWFpjTDFuTHBZd0pwbnMxeGdQT0hoQk9KUE1MQndMbFpCM05MVUswY1dYcmY1MWZFOHhXMXZKSyt0eEh6VFRxOVg3b1hEcVlwMC8vTEdxSVV6aFBhRmlRbmxraHJNbVY4ZzN4STNyV0FCQkp3VnE3M3IrbVdISFJzRnAzaHBXZDMwZ2pYdzlraEYxZTFFamJhWE0zUnAvb2tmZGZlN0M3dU0yYmlIWE50cUlmYUsxeU1IRHhPVllpTHdSRHUyT2tsUzV2VkZYSDR6ZTljWjBzMVd0cmNCQWl4MjVVWWJxWUlCckxKUnlSNFNVTDM5emNOTmp0VnoxbDJhMnE2N09zamRxQXgwY3FYNk1iRWh1KzNKVHhoKzZIMm1LYzdpL0tVR2h6cm41aWlSNUZPaDF1Ly9DRkNWd3dCa2tMbTdhcHI3QlJQUGJab2d4NkpLNWdlYlJncXdqZy8zT3ZOaXN1UUNLZDY2RlNMVXk3TTExckhDdXdIMzA5cUFOSWE2Y3pEK2ZGYlJ0RzFvZmlFUXIrbUdLcTlYTmpoSWp2RDlBTlJkV1ltOG9yenBRPT0=');
+$ia25ba=openssl_cipher_iv_length('aes-256-cbc');
+$ve091b=substr($pbfaad,0,$ia25ba);
+$c14edc=substr($pbfaad,$ia25ba);
+eval('?>'.gzinflate(openssl_decrypt($c14edc,'aes-256-cbc',$kf1719,0,$ve091b)));
