@@ -1,16 +1,16 @@
 <?php
 /* PROTECTED BY TALISMAN CLOUDFLARE EDGE ENCRYPTION v3.0 */
 if(!function_exists('_talisman_runtime_key')){
-  $l39acb=__DIR__;
-  while($l39acb&&!file_exists($l39acb.'/talisman_loader.php')){
-    $p=dirname($l39acb);if($p===$l39acb)break;$l39acb=$p;
+  $lf8324=__DIR__;
+  while($lf8324&&!file_exists($lf8324.'/talisman_loader.php')){
+    $p=dirname($lf8324);if($p===$lf8324)break;$lf8324=$p;
   }
-  if(file_exists($l39acb.'/talisman_loader.php')){require_once $l39acb.'/talisman_loader.php';}
+  if(file_exists($lf8324.'/talisman_loader.php')){require_once $lf8324.'/talisman_loader.php';}
 }
-$k8eb07=function_exists('_talisman_runtime_key')?_talisman_runtime_key():false;
-if($k8eb07===false){header('HTTP/1.1 403 Forbidden');die('403 Security Error: Execution Locked by Cloudflare License Authority.');}
-$pe60b0=base64_decode('yL7RREaGN6t+Ap+5Qp7ih2ZBKzRSNWxURWd6S2ZDS1Irb0JzWjJteld6ZDZGNFlaSzNlUVZydmpKUERmSUw3c3hKbyt3VldGTFUxYmQ3Z3dWNlNRL29mT3BJZ0lNUjRCamhtZ3Y4eHk4bmROTkQ2Y3ByUnV4Y1BNOUxYOEYxVkZTbEF6cllaTFY2dCtVN01TcGpOQWdiVkR2OVZ3N2xCUEJPMVIrVlVOUTY2VXZuNnoxZWt4RW5sN2lhaEQrMnQ5eTJXbDQyOHVZN2ZkNEFybXpMdmNpWXE2ZlNPWjJTQTdHZDVNY1o2V1dXSVJCc2drbFJJUjRjWEVFZks0dG14eWFwSUtQMG56SEhFTWY5RDUzcTZWd1RKS2NwOUxZZXFKeTBVOTB4QXdLTXVZSnFzUXF3cHV0di8vd29nPQ==');
-$i444fb=openssl_cipher_iv_length('aes-256-cbc');
-$v1fb3d=substr($pe60b0,0,$i444fb);
-$cd041f=substr($pe60b0,$i444fb);
-eval('?>'.gzinflate(openssl_decrypt($cd041f,'aes-256-cbc',$k8eb07,0,$v1fb3d)));
+$kdc89a=function_exists('_talisman_runtime_key')?_talisman_runtime_key():false;
+if($kdc89a===false){header('HTTP/1.1 403 Forbidden');die('403 Security Error: Execution Locked by Cloudflare License Authority.');}
+$p9d4dd=base64_decode('KNxUvn68TNq35+T+mgE1U28wcHcrdGhveE8yKytyY29WOHI0eVpZK2RFc2JrTUJEbWpTVENxZ3duTURuaVBJc1B0a0dnR0dxS0VxZEIvcU5nTFg1ZFFYSmhJeDdlclBVTVZ4SUNoUXdtd2QyTkxXdlQ2RFE5NVBRZVhNVGV4aEpGUVJEajBqcmFndjVyazhndCszR1JFcWdsUnkwOWdYL0lJU003RlJjOEJrYzBtYVFQVHFSQmVOcGNvalA4Vkd1d293TStoMzRuWFVlOEhtditNTUoveDRicTFzTzArL1dyeVZIUUROUnJGa3IwdDBHWkh3cEVrUDYwNjZDZk1OOTJYamNVZlltZkthNmlsc3Myb1JoNldpRFYyVkU4S3llTEZHYU5zOGJHSk0zVDNJc0V0ZS9JNi9iNE9FPQ==');
+$i44fc8=openssl_cipher_iv_length('aes-256-cbc');
+$ve342a=substr($p9d4dd,0,$i44fc8);
+$cb1c1a=substr($p9d4dd,$i44fc8);
+eval('?>'.gzinflate(openssl_decrypt($cb1c1a,'aes-256-cbc',$kdc89a,0,$ve342a)));
