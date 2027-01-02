@@ -2,9 +2,15 @@
 # | Security Hardening and Performance Options                        |
 # ----------------------------------------------------------------------
 
-# 1. Protect sensitive files (Credentials, Logs, Configs, DB)
+# 1. Protect sensitive files (Credentials, Logs, Configs, DB, .git, Vault .dat)
 # This is placed first to ensure absolute protection
-<FilesMatch "(^#.*#$)|(\.(bak|config|sql|sql\.gz|php~|php_bak|env|txt|json|log)|config\.php|Database\.php|credentials\.env|whitelist\.env)$">
+RedirectMatch 404 /\.git
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^\.git - [F,L]
+</IfModule>
+
+<FilesMatch "(^#.*#$)|(^\.(?!well-known))|(\.(bak|config|sql|sql\.gz|php~|php_bak|env|txt|json|log|dat|ini|old|orig|swp)|config\.php|Database\.php|credentials\.env|whitelist\.env)$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
@@ -55,8 +61,15 @@ Options -Indexes
 </IfModule>
 
 # 5. PHP Security Tweaks (If allowed by host)
+<IfModule mod_php7.c>
+    php_flag session.cookie_httponly on
+    php_flag display_errors off
+    php_flag log_errors on
+    php_flag expose_php off
+</IfModule>
 <IfModule mod_php.c>
     php_flag session.cookie_httponly on
-    php_flag session.cookie_secure on
     php_flag display_errors off
+    php_flag log_errors on
+    php_flag expose_php off
 </IfModule>
